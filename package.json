@@ -19,7 +19,7 @@
     "browser-game"
   ],
   "author": "Jayden Davis",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "dependencies": {
     "three": "^0.186.0"
